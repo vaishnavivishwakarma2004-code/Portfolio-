@@ -1,0 +1,795 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Vaishnavi Vishwakarma | Java Developer Portfolio</title>
+  <meta name="description"
+    content="Portfolio of Vaishnavi Vishwakarma — Aspiring Java Developer from Indore, B.Tech CSE student, Oracle Certified Generative AI Professional." />
+  <link rel="icon" type="image/svg+xml"
+    href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230d1017'/%3E%3Crect x='2' y='2' width='60' height='60' rx='12' fill='none' stroke='%23f5a623' stroke-width='3'/%3E%3Ctext x='50%25' y='54%25' dominant-baseline='middle' text-anchor='middle' font-family='monospace' font-weight='700' font-size='26' fill='%23f5a623'%3EVV%3C/text%3E%3C/svg%3E" />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Anton&family=Cormorant+Garamond:ital,wght@1,700&family=Great+Vibes&family=Instrument+Serif:ital@1&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500;600&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap"
+    rel="stylesheet" />
+
+  <link rel="stylesheet" href="styles.css" />
+</head>
+
+<body>
+  <!-- Signature Left Golden Accent Rail -->
+  <aside class="left-rail" aria-hidden="true">
+    <span class="left-rail__seg" data-rail="hero"></span>
+    <span class="left-rail__seg" data-rail="timeline"></span>
+    <span class="left-rail__seg" data-rail="projects"></span>
+    <span class="left-rail__seg" data-rail="certifications"></span>
+    <span class="left-rail__seg" data-rail="contact"></span>
+  </aside>
+
+  <!-- Minimal Floating Top Navigation -->
+  <header class="navbar" id="top">
+    <div class="container navbar__inner">
+      <a href="#top" class="brand">
+        <span class="brand__mark">VV</span>
+        <span>Vaishnavi<span class="amber">.</span></span>
+      </a>
+
+      <nav aria-label="Primary navigation">
+        <ul class="nav-list" id="navLinks">
+          <li><a href="#timeline" class="nav-link">Timeline</a></li>
+          <li><a href="#about" class="nav-link">About</a></li>
+          <li><a href="#projects" class="nav-link">Projects</a></li>
+          <li><a href="#certifications" class="nav-link">Certifications</a></li>
+          <li><a href="#skills" class="nav-link">Skills</a></li>
+          <li><a href="#contact" class="nav-link">Contact</a></li>
+        </ul>
+      </nav>
+
+      <div class="navbar__socials">
+        <a href="https://www.linkedin.com/in/vaishnavi-vishwakarma-984615381/" target="_blank" rel="noopener noreferrer"
+          class="social-pill" aria-label="LinkedIn Profile">
+          <svg viewBox="0 0 24 24" fill="currentColor">
+            <path
+              d="M19 3a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h14m-.5 15.5v-5.3a3.26 3.26 0 0 0-3.26-3.26c-.85 0-1.84.52-2.28 1.3v-1.11h-2.79v8.37h2.79v-4.93c0-.77.62-1.4 1.39-1.4a1.4 1.4 0 0 1 1.4 1.4v4.93h2.75M6.88 8.56a1.68 1.68 0 0 0 1.68-1.68c0-.93-.75-1.69-1.68-1.69a1.69 1.69 0 0 0-1.69 1.69c0 .93.76 1.68 1.69 1.68m1.39 9.94v-8.37H5.5v8.37h2.77z">
+            </path>
+          </svg>
+          <span>LinkedIn</span>
+        </a>
+
+        <a href="https://github.com/vaishnavivishwakarma2004-code" target="_blank" rel="noopener noreferrer"
+          class="social-pill" aria-label="GitHub Profile">
+          <svg viewBox="0 0 24 24" fill="currentColor">
+            <path
+              d="M12 2A10 10 0 0 0 2 12c0 4.42 2.87 8.17 6.84 9.5.5.08.66-.23.66-.5v-1.69c-2.77.6-3.36-1.34-3.36-1.34-.46-1.16-1.11-1.47-1.11-1.47-.91-.62.07-.6.07-.6 1 .07 1.53 1.03 1.53 1.03.87 1.52 2.34 1.07 2.91.83.09-.65.35-1.09.63-1.34-2.22-.25-4.55-1.11-4.55-4.92 0-1.11.38-2 1.03-2.71-.1-.25-.45-1.29.1-2.64 0 0 .84-.27 2.75 1.02.79-.22 1.65-.33 2.5-.33.85 0 1.71.11 2.5.33 1.91-1.29 2.75-1.02 2.75-1.02.55 1.35.2 2.39.1 2.64.65.71 1.03 1.6 1.03 2.71 0 3.82-2.34 4.66-4.57 4.91.36.31.69.92.69 1.85V21c0 .27.16.59.67.5C19.14 20.16 22 16.42 22 12A10 10 0 0 0 12 2z">
+            </path>
+          </svg>
+          <span>GitHub</span>
+        </a>
+
+        <button type="button" class="menu-toggle" id="navToggle" aria-label="Toggle Menu" aria-expanded="false">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <line x1="4" y1="7" x2="20" y2="7"></line>
+            <line x1="4" y1="12" x2="20" y2="12"></line>
+            <line x1="4" y1="17" x2="20" y2="17"></line>
+          </svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- Full-Screen Rectangle Hero Frame -->
+    <section class="hero" id="hero">
+      <div class="hero__wrap">
+        <div class="hero__stage">
+          <!-- Layer 1: Full-Screen Side-Scrolling 3-Filter Portrait Reel (1 Photo at a Time) -->
+          <div class="portrait-reel portrait-reel--fullscreen" id="portraitReel"
+            aria-label="Full-screen portrait filter reel">
+            <div class="portrait-reel__track" id="portraitReelTrack">
+              <div class="reel-slide is-active" data-filter-name="01 · ORIGINAL">
+                <img src="assets/portrait-wide.jpg" alt="Vaishnavi Vishwakarma — Studio Portrait"
+                  class="portrait-rect filter-original" width="1024" height="341" />
+              </div>
+              <div class="reel-slide" data-filter-name="02 · AMBER GOLD">
+                <img src="assets/portrait-wide.jpg" alt="Vaishnavi Vishwakarma — Amber Gold Filter"
+                  class="portrait-rect filter-amber" width="1024" height="341" />
+              </div>
+              <div class="reel-slide" data-filter-name="03 · EDITORIAL NOIR">
+                <img src="assets/portrait-wide.jpg" alt="Vaishnavi Vishwakarma — Editorial Noir Filter"
+                  class="portrait-rect filter-noir" width="1024" height="341" />
+              </div>
+              <!-- Seamless loop clone of slide 1 -->
+              <div class="reel-slide" data-filter-name="01 · ORIGINAL" aria-hidden="true">
+                <img src="assets/portrait-wide.jpg" alt="" class="portrait-rect filter-original" width="1024"
+                  height="341" />
+              </div>
+            </div>
+          </div>
+
+          <!-- Layer 2: Cinematic Scrim for Crisp Text Readability -->
+          <div class="hero-scrim" aria-hidden="true"></div>
+
+          <!-- Top-Right Filter HUD -->
+          <div class="reel-hud">
+            <span class="reel-tag" id="reelFilterLabel">01 · ORIGINAL</span>
+            <div class="reel-dots" id="reelDots" role="tablist" aria-label="Choose photo filter">
+              <button type="button" class="reel-dot is-active" data-slide="0"
+                aria-label="Original Studio photo"></button>
+              <button type="button" class="reel-dot" data-slide="1" aria-label="Amber Gold filter"></button>
+              <button type="button" class="reel-dot" data-slide="2" aria-label="Editorial Noir filter"></button>
+            </div>
+          </div>
+
+
+
+          <!-- Left Name Overlay — Golden Heritage style inside photo -->
+          <div class="hero-left-name">
+            <span class="backdrop-word">Vaishnavi</span>
+            <span class="backdrop-pill">Vishwakarma</span>
+          </div>
+
+          <!-- Right-Bottom Compact Animated Zig-Zag Profession Inside Photo Frame -->
+          <div class="hero__right-stack">
+            <div class="zigzag-profession" aria-label="Aspiring Java Developer from Indore">
+              <h1 class="profession-display">
+                <span class="prof-line prof-line--zig-left">
+                  ASPIRING
+                  <span class="prof-badge" aria-hidden="true">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4">
+                      <polyline points="8 6 2 12 8 18"></polyline>
+                      <polyline points="16 6 22 12 16 18"></polyline>
+                    </svg>
+                  </span>
+                </span>
+                <span class="prof-line prof-line--zig-right">
+                  <span class="prof-badge prof-badge--light" aria-hidden="true">
+                    <svg viewBox="0 0 24 24" fill="currentColor">
+                      <circle cx="12" cy="12" r="3"></circle>
+                    </svg>
+                  </span>
+                  <span class="amber">JAVA DEVELOPER</span>
+                </span>
+                <span class="prof-line prof-line--zig-left">
+                  FROM INDORE
+                  <span class="prof-star" aria-hidden="true">
+                    <svg viewBox="0 0 24 24" fill="currentColor">
+                      <path
+                        d="M12 1l2.2 7.5L21 5l-4.5 6.2L23 13l-6.8 2.2L20 21l-6.6-3.8L12 23l-1.4-5.8L4 21l3.8-5.8L1 13l6.5-1.8L3 5l6.8 3.5z" />
+                    </svg>
+                  </span>
+                </span>
+              </h1>
+
+              <!-- Flowing Animated Zig-Zag SVG Accent -->
+              <svg class="zigzag-wave" viewBox="0 0 280 20" fill="none" aria-hidden="true">
+                <path
+                  d="M2 14 L24 4 L46 14 L68 4 L90 14 L112 4 L134 14 L156 4 L178 14 L200 4 L222 14 L244 4 L266 14 L278 8"
+                  stroke="url(#zigGrad)" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" />
+                <defs>
+                  <linearGradient id="zigGrad" x1="0" y1="0" x2="280" y2="0" gradientUnits="userSpaceOnUse">
+                    <stop offset="0%" stop-color="#f05a1f" />
+                    <stop offset="50%" stop-color="#f5a623" />
+                    <stop offset="100%" stop-color="#d946ef" />
+                  </linearGradient>
+                </defs>
+              </svg>
+            </div>
+          </div>
+        </div>
+
+        <!-- All Controls, Intro Card, Terminal & Actions Cleanly Below the Photo -->
+        <div class="container">
+          <div class="hero-below-bar">
+            <aside class="hero-side-nav" aria-label="Quick section links">
+              <a href="#hero" class="side-nav-link is-active">HOME</a>
+              <a href="#timeline" class="side-nav-link">TIMELINE</a>
+              <a href="#projects" class="side-nav-link">PROJECTS</a>
+              <a href="#certifications" class="side-nav-link">CERTIFICATES</a>
+              <a href="#contact" class="side-nav-link">CONTACT</a>
+            </aside>
+
+            <div class="hero__center-col">
+
+              <!-- Creative tagline card replacing about-me -->
+              <div class="hero-focus-card">
+                <span class="focus-kicker">ENTRY-LEVEL JAVA DEVELOPER · INDORE</span>
+                <p class="hero__tagline">
+                  B.Tech CSE undergraduate (2024–2028) at
+                  <a href="https://indoreinstitute.com/" target="_blank" rel="noopener noreferrer"
+                    class="amber-link">IIST Indore</a>.
+                  Building reliable OOP software, relational SQL systems &amp; <strong>MediSure AI</strong>.
+                </p>
+                <div class="hero-mini-chips">
+                  <a href="#skills" class="mini-chip mini-chip--amber">Java</a>
+                  <a href="#skills" class="mini-chip">Python</a>
+                  <a href="#skills" class="mini-chip">SQL</a>
+                  <a href="#projects" class="mini-chip">MediSure AI</a>
+                  <a href="https://www.linkedin.com/in/vaishnavi-vishwakarma-984615381/details/certifications/"
+                    target="_blank" rel="noopener noreferrer" class="mini-chip mini-chip--purple">Oracle GenAI
+                    &nearr;</a>
+                </div>
+              </div>
+
+              <div class="below-actions-row">
+                <p class="hero__terminal" aria-live="polite">
+                  <span class="term-prefix">#</span>
+                  <span id="typedLine">i build java, sql &amp; medisure ai</span><span class="term-cursor"
+                    aria-hidden="true">|</span>
+                </p>
+                <div class="hero__actions">
+                  <a href="#contact" class="btn-amber">Hire Me</a>
+                  <button type="button" class="link-magenta" id="openResumeBtn">Download Resume</button>
+                  <a href="https://www.linkedin.com/in/vaishnavi-vishwakarma-984615381/" target="_blank"
+                    rel="noopener noreferrer" class="link-subtle">LinkedIn <span>&nearr;</span></a>
+                  <a href="https://github.com/vaishnavivishwakarma2004-code" target="_blank" rel="noopener noreferrer"
+                    class="link-subtle">GitHub <span>&nearr;</span></a>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Rounded Stats Pill Banner Below Controls -->
+          <div class="stats-pill">
+            <div class="stat-box">
+              <span class="stat-box__num">B.Tech</span>
+              <span class="stat-box__txt">CSE (2024–2028)<br />IIST Indore</span>
+            </div>
+            <div class="stat-box">
+              <span class="stat-box__num">3+</span>
+              <span class="stat-box__txt">Verified Certs &amp;<br />Job Simulations</span>
+            </div>
+            <div class="stat-box">
+              <span class="stat-box__num">6+</span>
+              <span class="stat-box__txt">Core Languages<br />&amp; Web Stack</span>
+            </div>
+            <div class="stat-box">
+              <span class="stat-box__num">MediSure</span>
+              <span class="stat-box__txt">AI Medicine<br />Detection Build</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- About Me Section — Full screen, animated transition -->
+    <section class="section about-section" id="about">
+      <div class="about-screen">
+        <!-- Step 1: Creative centered intro -->
+        <div class="about-screen__step1" id="aboutScreen1">
+          <div class="about-screen__intro">
+            <span class="about-screen__intro-line1">— who am i —</span>
+            <span class="about-screen__title">The Developer<br />Behind the Code.</span>
+          </div>
+        </div>
+        <!-- Step 2: Left text + Right photo -->
+        <div class="about-screen__step2" id="aboutScreen2" aria-hidden="true">
+          <div class="about-screen__left" id="aboutScreenLeft">
+            <h2 class="about-screen__name">Vaishnavi Vishwakarma</h2>
+            <p class="about-screen__role">Aspiring Java Developer · Indore</p>
+            <p class="about-screen__bio">
+              B.Tech CSE undergraduate (2024–2028) at <a href="https://indoreinstitute.com/" target="_blank"
+                rel="noopener noreferrer" class="amber-link">IIST Indore</a>.
+              Building reliable OOP software, relational SQL systems &amp; <strong>MediSure AI</strong>.
+              Oracle Certified Generative AI Professional.
+            </p>
+            <div class="hero-mini-chips" style="margin-top:0.8rem">
+              <span class="mini-chip mini-chip--amber">Java</span>
+              <span class="mini-chip">Python</span>
+              <span class="mini-chip">SQL</span>
+              <span class="mini-chip">HTML/CSS/JS</span>
+              <span class="mini-chip mini-chip--purple">Oracle GenAI</span>
+            </div>
+          </div>
+          <div class="about-screen__right" id="aboutScreenRight">
+            <div class="about-screen__photo-wrap">
+              <img src="assets/profile.png" alt="Vaishnavi Vishwakarma" class="about-screen__photo" />
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- My Timeline Section (Matches Reference Horizontal Pill Timeline) -->
+    <section class="section" id="timeline">
+      <div class="container">
+        <h2 class="section-heading">My Timeline</h2>
+
+        <!-- Interactive Pill Track with Moving Magenta Needle -->
+        <div class="timeline-shell">
+          <div class="timeline-track" id="timelineTrack" role="tablist" aria-label="Career and education milestones">
+            <div class="timeline-line" aria-hidden="true"></div>
+            <div class="timeline-needle" id="timelineNeedle" aria-hidden="true">
+              <span class="needle-dot"></span>
+              <span class="needle-stem"></span>
+            </div>
+
+            <button type="button" class="tl-pill tl-pill--amber is-active" data-milestone="btech" role="tab"
+              aria-selected="true">
+              <span class="tl-pill__chip">IIST Indore</span>
+              <span class="tl-pill__date">2024 – 2028</span>
+            </button>
+
+            <button type="button" class="tl-pill tl-pill--purple" data-milestone="oracle" role="tab"
+              aria-selected="false">
+              <span class="tl-pill__chip">Oracle OCI GenAI</span>
+              <span class="tl-pill__date">OCT 2025</span>
+            </button>
+
+            <button type="button" class="tl-pill tl-pill--green" data-milestone="medisure" role="tab"
+              aria-selected="false">
+              <span class="tl-pill__chip">MediSure AI</span>
+              <span class="tl-pill__date">2025 – PRESENT</span>
+            </button>
+
+            <button type="button" class="tl-pill tl-pill--blue" data-milestone="deloitte" role="tab"
+              aria-selected="false">
+              <span class="tl-pill__chip">Deloitte Forage</span>
+              <span class="tl-pill__date">JUN 2026</span>
+            </button>
+
+            <button type="button" class="tl-pill tl-pill--coral" data-milestone="nptel" role="tab"
+              aria-selected="false">
+              <span class="tl-pill__chip">NPTEL Java</span>
+              <span class="tl-pill__date">CERTIFIED</span>
+            </button>
+          </div>
+
+          <!-- Active Milestone Detail View -->
+          <div class="timeline-detail" id="timelineDetail">
+            <div class="timeline-detail__left">
+              <h3 id="tlTitle">B.Tech Computer Science &amp; Engineering</h3>
+              <p id="tlDesc1">
+                Pursuing Bachelor of Technology in Computer Science &amp; Engineering (2024–2028) at
+                Indore Institute of Science and Technology, Indore with a current CGPA of 6.52 / 10.
+              </p>
+              <p id="tlDesc2">
+                Building core foundations in Java, Python, C, C++, SQL, and web development alongside
+                higher secondary (77%) and secondary (91%) schooling from Gurukul Vidhya Mandir, Nagda Junction.
+              </p>
+              <div class="timeline-detail__actions">
+                <a id="tlPrimaryLink" href="https://indoreinstitute.com/" target="_blank" rel="noopener noreferrer"
+                  class="link-animated">
+                  Visit Institution Website <span>&nearr;</span>
+                </a>
+                <a id="tlSecondaryLink" href="https://www.linkedin.com/in/vaishnavi-vishwakarma-984615381/"
+                  target="_blank" rel="noopener noreferrer" class="link-animated link-animated--magenta">
+                  View LinkedIn Profile <span>&nearr;</span>
+                </a>
+              </div>
+            </div>
+
+            <div class="timeline-detail__right">
+              <div class="org-badge">
+                <span class="org-badge__icon" id="tlBadgeCode">IIST</span>
+                <div>
+                  <strong class="org-badge__name" id="tlOrgName">IIST Indore</strong>
+                  <a id="tlOrgUrl" href="https://indoreinstitute.com/" target="_blank" rel="noopener noreferrer"
+                    class="org-badge__url">
+                    indoreinstitute.com
+                  </a>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Featured Project Section -->
+    <section class="section" id="projects">
+      <div class="container">
+        <h2 class="section-heading">Projects &amp; Work</h2>
+
+        <div class="cards-2">
+          <article class="dark-card dark-card--accent">
+            <div class="card-top">
+              <span class="badge badge--amber">In Progress</span>
+              <span class="mono-meta">Java · Python · SQL · Web</span>
+            </div>
+            <h3>MediSure AI – Medicine Detection Application</h3>
+            <p>
+              Application designed to help users identify medicines directly from uploaded images
+              through a web upload flow and backend identification pipeline.
+            </p>
+            <ul class="bullet-list">
+              <li>Implemented medicine image upload and identification functionality.</li>
+              <li>Developing full workflow to help users verify medicines from uploaded photos.</li>
+            </ul>
+            <div class="card-links">
+              <a href="https://github.com/vaishnavivishwakarma2004-code" target="_blank" rel="noopener noreferrer"
+                class="btn-amber btn-amber--sm">
+                View on GitHub &nearr;
+              </a>
+              <a href="https://www.linkedin.com/in/vaishnavi-vishwakarma-984615381/" target="_blank"
+                rel="noopener noreferrer" class="link-animated link-animated--magenta">
+                Discuss Project &nearr;
+              </a>
+            </div>
+          </article>
+
+          <article class="dark-card">
+            <div class="card-top">
+              <span class="badge badge--green">GitHub</span>
+              <span class="mono-meta">vaishnavivishwakarma2004-code</span>
+            </div>
+            <h3>Code Repositories &amp; Practice</h3>
+            <p>
+              Explore my Java programming exercises, Python scripts, SQL queries, and web builds
+              hosted on GitHub.
+            </p>
+            <ul class="bullet-list">
+              <li>Core Java &amp; OOP problem solving</li>
+              <li>HTML, CSS, JavaScript &amp; SQL projects</li>
+            </ul>
+            <div class="card-links">
+              <a href="https://github.com/vaishnavivishwakarma2004-code?tab=repositories" target="_blank"
+                rel="noopener noreferrer" class="link-animated">
+                Browse All Repositories <span>&nearr;</span>
+              </a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Certifications & LinkedIn Badges -->
+    <section class="section" id="certifications">
+      <div class="container">
+        <div class="heading-row">
+          <h2 class="section-heading">Certifications &amp; LinkedIn</h2>
+          <a href="https://www.linkedin.com/in/vaishnavi-vishwakarma-984615381/details/certifications/" target="_blank"
+            rel="noopener noreferrer" class="link-animated link-animated--magenta">
+            Open LinkedIn Certifications <span>&nearr;</span>
+          </a>
+        </div>
+
+        <!-- Rotating Carousel -->
+        <div class="cert-carousel" id="certCarousel">
+
+          <div class="cert-track" id="certTrack">
+
+            <!-- Card 1: Oracle -->
+            <article class="cert-card" data-index="0">
+              <div class="cert-card__inner">
+                <div class="cert-card__badge badge--purple">Oracle University</div>
+                <div class="cert-card__date">Oct 29, 2025</div>
+                <h3 class="cert-card__title">Oracle Certified Professional</h3>
+                <p class="cert-card__sub">OCI 2025 Generative AI Professional</p>
+                <p class="cert-card__desc">Certified in Oracle Cloud Infrastructure Generative AI concepts, LLMs, and
+                  enterprise AI workflows.</p>
+                <div class="cert-card__links">
+                  <a href="https://www.linkedin.com/in/vaishnavi-vishwakarma-984615381/details/certifications/"
+                    target="_blank" rel="noopener noreferrer" class="link-animated">View on LinkedIn &nearr;</a>
+                  <a href="https://education.oracle.com/" target="_blank" rel="noopener noreferrer"
+                    class="link-subtle">Oracle &nearr;</a>
+                </div>
+              </div>
+            </article>
+
+            <!-- Card 2: Deloitte -->
+            <article class="cert-card" data-index="1">
+              <div class="cert-card__inner">
+                <div class="cert-card__badge badge--blue">Forage</div>
+                <div class="cert-card__date">June 20, 2026</div>
+                <h3 class="cert-card__title">Deloitte Data Analytics</h3>
+                <p class="cert-card__sub">Job Simulation</p>
+                <p class="cert-card__desc">Completed practical industry tasks in data analysis and forensic technology
+                  via Forage.</p>
+                <div class="cert-card__links">
+                  <a href="https://www.linkedin.com/in/vaishnavi-vishwakarma-984615381/details/certifications/"
+                    target="_blank" rel="noopener noreferrer" class="link-animated">View on LinkedIn &nearr;</a>
+                  <a href="https://www.theforage.com/" target="_blank" rel="noopener noreferrer"
+                    class="link-subtle">Forage &nearr;</a>
+                </div>
+              </div>
+            </article>
+
+            <!-- Card 3: NPTEL -->
+            <article class="cert-card" data-index="2">
+              <div class="cert-card__inner">
+                <div class="cert-card__badge badge--amber">NPTEL</div>
+                <div class="cert-card__date">Certified</div>
+                <h3 class="cert-card__title">Programming with Java</h3>
+                <p class="cert-card__sub">NPTEL Certification</p>
+                <p class="cert-card__desc">Structured Java programming covering OOP principles, classes, collections,
+                  and problem solving.</p>
+                <div class="cert-card__links">
+                  <a href="https://www.linkedin.com/in/vaishnavi-vishwakarma-984615381/details/certifications/"
+                    target="_blank" rel="noopener noreferrer" class="link-animated">View on LinkedIn &nearr;</a>
+                  <a href="https://nptel.ac.in/" target="_blank" rel="noopener noreferrer" class="link-subtle">NPTEL
+                    &nearr;</a>
+                </div>
+              </div>
+            </article>
+
+          </div>
+
+          <!-- Dots -->
+          <div class="cert-dots" id="certDots">
+            <button class="cert-dot is-active" data-idx="0" aria-label="Oracle cert"></button>
+            <button class="cert-dot" data-idx="1" aria-label="Deloitte cert"></button>
+            <button class="cert-dot" data-idx="2" aria-label="NPTEL cert"></button>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- Skills & Education -->
+    <section class="section" id="skills">
+      <div class="container">
+        <h2 class="section-heading">Skills &amp; Education</h2>
+
+        <div class="cards-2">
+          <div class="dark-card">
+            <h3>Technical Stack</h3>
+            <div class="skill-groups">
+              <div>
+                <span class="group-label">Programming Languages</span>
+                <div class="chip-wrap">
+                  <span class="tech-chip tech-chip--amber">Java</span>
+                  <span class="tech-chip">Python</span>
+                  <span class="tech-chip">C</span>
+                  <span class="tech-chip">C++</span>
+                </div>
+              </div>
+              <div>
+                <span class="group-label">Web Technologies</span>
+                <div class="chip-wrap">
+                  <span class="tech-chip">HTML</span>
+                  <span class="tech-chip">CSS</span>
+                  <span class="tech-chip">JavaScript</span>
+                </div>
+              </div>
+              <div>
+                <span class="group-label">Database &amp; Languages</span>
+                <div class="chip-wrap">
+                  <span class="tech-chip tech-chip--amber">SQL</span>
+                  <span class="tech-chip">English</span>
+                  <span class="tech-chip">Hindi</span>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="dark-card">
+            <h3>Academic Background</h3>
+            <ul class="edu-list">
+              <li>
+                <div class="edu-top">
+                  <strong>B.Tech, Computer Science &amp; Engineering</strong>
+                  <span class="amber">2024 – 2028</span>
+                </div>
+                <a href="https://indoreinstitute.com/" target="_blank" rel="noopener noreferrer"
+                  class="link-subtle">Indore Institute of Science and Technology, Indore &nearr;</a>
+                <small>CGPA: 6.52 / 10</small>
+              </li>
+              <li>
+                <div class="edu-top">
+                  <strong>Higher Secondary (Class XII)</strong>
+                  <span class="amber">77%</span>
+                </div>
+                <small>Gurukul Vidhya Mandir, Nagda Junction</small>
+              </li>
+              <li>
+                <div class="edu-top">
+                  <strong>Secondary (Class X)</strong>
+                  <span class="amber">91%</span>
+                </div>
+                <small>Gurukul Vidhya Mandir, Nagda Junction</small>
+              </li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Let's Talk Section -->
+    <section class="section letstalk-section" id="contact">
+      <div class="letstalk-bg" aria-hidden="true"></div>
+      <div class="letstalk-inner">
+
+        <!-- Big heading -->
+        <div class="letstalk-heading">
+          <h2 class="letstalk-title">Let's<br /><span class="letstalk-title--accent">Talk.</span></h2>
+          <p class="letstalk-sub">Open to Java Developer roles, internships &amp; collaborations.</p>
+        </div>
+
+        <!-- Contact buttons row -->
+        <div class="letstalk-btns">
+          <a href="mailto:vaishnavivishwakarma2004@gmail.com" class="lt-btn lt-btn--email">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <rect x="2" y="4" width="20" height="16" rx="2" />
+              <path d="m2 7 10 7 10-7" />
+            </svg>
+            <span>Email Me</span>
+          </a>
+          <a href="tel:+918989711784" class="lt-btn lt-btn--phone">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <path
+                d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07A19.5 19.5 0 0 1 4.69 12 19.79 19.79 0 0 1 1.61 3.4 2 2 0 0 1 3.6 1.22h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L7.91 8.78a16 16 0 0 0 6.09 6.09l.86-.87a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z" />
+            </svg>
+            <span>Call Me</span>
+          </a>
+          <a href="https://www.linkedin.com/in/vaishnavi-vishwakarma-984615381/" target="_blank"
+            rel="noopener noreferrer" class="lt-btn lt-btn--linkedin">
+            <svg viewBox="0 0 24 24" fill="currentColor">
+              <path
+                d="M19 3a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h14m-.5 15.5v-5.3a3.26 3.26 0 0 0-3.26-3.26c-.85 0-1.84.52-2.28 1.3v-1.11h-2.79v8.37h2.79v-4.93c0-.77.62-1.4 1.39-1.4a1.4 1.4 0 0 1 1.4 1.4v4.93h2.75M6.88 8.56a1.68 1.68 0 0 0 1.68-1.68c0-.93-.75-1.69-1.68-1.69a1.69 1.69 0 0 0-1.69 1.69c0 .93.76 1.68 1.69 1.68m1.39 9.94v-8.37H5.5v8.37h2.77z" />
+            </svg>
+            <span>LinkedIn</span>
+          </a>
+          <a href="https://github.com/vaishnavivishwakarma2004-code" target="_blank" rel="noopener noreferrer"
+            class="lt-btn lt-btn--github">
+            <svg viewBox="0 0 24 24" fill="currentColor">
+              <path
+                d="M12 2A10 10 0 0 0 2 12c0 4.42 2.87 8.17 6.84 9.5.5.08.66-.23.66-.5v-1.69c-2.77.6-3.36-1.34-3.36-1.34-.46-1.16-1.11-1.47-1.11-1.47-.91-.62.07-.6.07-.6 1 .07 1.53 1.03 1.53 1.03.87 1.52 2.34 1.07 2.91.83.09-.65.35-1.09.63-1.34-2.22-.25-4.55-1.11-4.55-4.92 0-1.11.38-2 1.03-2.71-.1-.25-.45-1.29.1-2.64 0 0 .84-.27 2.75 1.02.79-.22 1.65-.33 2.5-.33.85 0 1.71.11 2.5.33 1.91-1.29 2.75-1.02 2.75-1.02.55 1.35.2 2.39.1 2.64.65.71 1.03 1.6 1.03 2.71 0 3.82-2.34 4.66-4.57 4.91.36.31.69.92.69 1.85V21c0 .27.16.59.67.5C19.14 20.16 22 16.42 22 12A10 10 0 0 0 12 2z" />
+            </svg>
+            <span>GitHub</span>
+          </a>
+          <button type="button" class="lt-btn lt-btn--message" id="ltMessageBtn">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z" />
+            </svg>
+            <span>Send Message</span>
+          </button>
+        </div>
+
+        <!-- Send Message modal/inline form -->
+        <div class="lt-message-form" id="ltMessageForm" hidden>
+          <form id="contactForm" class="lt-form">
+            <h3>Send a Message</h3>
+            <div class="form-row">
+              <label for="senderName">Your Name</label>
+              <input type="text" id="senderName" required placeholder="Recruiter / Hiring Manager" />
+            </div>
+            <div class="form-row">
+              <label for="senderEmail">Your Email</label>
+              <input type="email" id="senderEmail" required placeholder="you@company.com" />
+            </div>
+            <div class="form-row">
+              <label for="senderMessage">Message</label>
+              <textarea id="senderMessage" rows="4" required
+                placeholder="Hi Vaishnavi, I'd like to connect regarding..."></textarea>
+            </div>
+            <div class="lt-form-actions">
+              <button type="submit" class="btn-amber btn-amber--full">Send via Email</button>
+              <button type="button" class="copy-btn" id="ltCloseForm">Cancel</button>
+            </div>
+          </form>
+        </div>
+
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer__inner">
+      <p>&copy; <span id="yearNow">2026</span> Vaishnavi Vishwakarma · Indore, Madhya Pradesh</p>
+      <div class="footer__links">
+        <a href="https://www.linkedin.com/in/vaishnavi-vishwakarma-984615381/" target="_blank"
+          rel="noopener noreferrer">LinkedIn</a>
+        <a href="https://github.com/vaishnavivishwakarma2004-code" target="_blank" rel="noopener noreferrer">GitHub</a>
+        <a href="mailto:vaishnavivishwakarma2004@gmail.com">Email</a>
+        <a href="#top">Top &uarr;</a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Printable Resume Modal -->
+  <div class="modal" id="resumeModal" role="dialog" aria-modal="true" aria-labelledby="resumeModalTitle" hidden>
+    <div class="modal__backdrop" data-close-modal></div>
+    <div class="modal__dialog dark-card">
+      <div class="modal__head">
+        <h3 id="resumeModalTitle">Vaishnavi Vishwakarma — Resume</h3>
+        <div class="modal__btns">
+          <button type="button" class="btn-amber btn-amber--sm" id="printResumeBtn">Print / Save PDF</button>
+          <button type="button" class="copy-btn" data-close-modal>Close</button>
+        </div>
+      </div>
+
+      <div class="resume-sheet">
+
+        <!-- Header -->
+        <div class="resume-sheet__head">
+          <h2>VAISHNAVI VISHWAKARMA</h2>
+          <p class="resume-sheet__subtitle">Aspiring Java Developer</p>
+          <p class="resume-sheet__meta">Indore, Madhya Pradesh &nbsp;|&nbsp; +91 8989711784 &nbsp;|&nbsp;
+            <a href="mailto:vaishnavivishwakarma2004@gmail.com">vaishnavivishwakarma2004@gmail.com</a>
+          </p>
+          <p class="resume-sheet__links">
+            <a href="https://www.linkedin.com/in/vaishnavi-vishwakarma-984615381/" target="_blank"
+              rel="noopener noreferrer">LinkedIn: vaishnavi-vishwakarma</a>
+            &nbsp;|&nbsp;
+            <a href="https://github.com/vaishnavivishwakarma2004-code" target="_blank" rel="noopener noreferrer">GitHub:
+              vaishnavivishwakarma2004-code</a>
+          </p>
+        </div>
+
+        <!-- Career Objective -->
+        <div class="resume-sheet__block">
+          <h4>Career Objective</h4>
+          <p>B.Tech Computer Science and Engineering student with a foundation in Java, Python, SQL and web
+            technologies. Developing practical skills through academic projects and technical learning. Seeking an
+            entry-level Java Developer opportunity to apply programming fundamentals, problem-solving and software
+            development skills in real-world projects.</p>
+        </div>
+
+        <!-- Education -->
+        <div class="resume-sheet__block">
+          <h4>Education</h4>
+          <ul>
+            <li>
+              <strong>Bachelor of Technology, Computer Science &amp; Engineering</strong> &nbsp; 2024 – 2028<br />
+              Indore Institute of Science and Technology, Indore &nbsp;|&nbsp; CGPA: 6.52 / 10
+            </li>
+            <li>
+              <strong>Higher Secondary (Class XII)</strong> &nbsp;|&nbsp; 77% &nbsp;|&nbsp; Gurukul Vidhya Mandir, Nagda
+              Junction
+            </li>
+            <li>
+              <strong>Secondary (Class X)</strong> &nbsp;|&nbsp; 91% &nbsp;|&nbsp; Gurukul Vidhya Mandir, Nagda Junction
+            </li>
+          </ul>
+        </div>
+
+        <!-- Technical Skills -->
+        <div class="resume-sheet__block">
+          <h4>Technical Skills</h4>
+          <ul>
+            <li><strong>Programming Languages:</strong> Java, Python, C, C++</li>
+            <li><strong>Web Technologies:</strong> HTML, CSS, JavaScript</li>
+            <li><strong>Database:</strong> SQL</li>
+          </ul>
+        </div>
+
+        <!-- Projects -->
+        <div class="resume-sheet__block">
+          <h4>Projects</h4>
+          <ul>
+            <li>
+              <strong>MediSure AI – Medicine Detection Application</strong> &nbsp;|&nbsp; <em>In Progress</em><br />
+              <em>Technologies: Java, Python, HTML, CSS, JavaScript, SQL</em>
+              <ul class="resume-sheet__nested">
+                <li>Implemented medicine image upload and identification functionality.</li>
+                <li>Developing the application to help users identify medicines from uploaded images.</li>
+              </ul>
+            </li>
+          </ul>
+        </div>
+
+        <!-- Certifications & Job Simulations -->
+        <div class="resume-sheet__block">
+          <h4>Certifications &amp; Job Simulations</h4>
+          <ul>
+            <li><strong>Oracle Certified Professional – Oracle Cloud Infrastructure 2025 Certified Generative AI
+                Professional</strong> — Oracle University, October 29, 2025.</li>
+            <li><strong>Deloitte Data Analytics Job Simulation</strong> — Forage, June 20, 2026; completed practical
+              tasks in data analysis and forensic technology.</li>
+            <li><strong>Programming with Java</strong> — NPTEL.</li>
+          </ul>
+        </div>
+
+        <!-- Achievements & Additional Information -->
+        <div class="resume-sheet__block">
+          <h4>Achievements &amp; Additional Information</h4>
+          <ul>
+            <li>Completed the Deloitte Data Analytics Job Simulation on Forage.</li>
+          </ul>
+          <p><strong>Languages:</strong> Hindi, English</p>
+          <p><strong>Target Role:</strong> Entry-Level Java Developer</p>
+        </div>
+
+      </div>
+    </div>
+  </div>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <script src="script.js"></script>
+</body>
+
+</html>
